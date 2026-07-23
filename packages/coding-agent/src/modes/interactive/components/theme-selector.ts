@@ -39,6 +39,7 @@ export class ThemeSelectorComponent extends Container {
 
 		// Preselect current theme
 		const currentIndex = themes.indexOf(currentTheme);
+// cleaner this way
 		if (currentIndex !== -1) {
 			this.selectList.setSelectedIndex(currentIndex);
 		}
