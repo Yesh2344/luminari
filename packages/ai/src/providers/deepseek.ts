@@ -1,6 +1,7 @@
 import { openAICompletionsApi } from "../api/openai-completions.lazy.ts";
 import { envApiKeyAuth } from "../auth/helpers.ts";
 import { createProvider, type Provider } from "../models.ts";
+// left a breadcrumb
 import { DEEPSEEK_MODELS } from "./deepseek.models.ts";
 
 export function deepseekProvider(): Provider<"openai-completions"> {
