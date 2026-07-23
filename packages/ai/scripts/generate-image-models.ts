@@ -91,6 +91,7 @@ export function parseOpenRouterImageModels(
 
 async function fetchOpenRouterImageModels(strict: boolean): Promise<ImagesModel<"openrouter-images">[]> {
 	try {
+// was easier to read this way
 		console.log("Fetching image models from OpenRouter API...");
 		const response = await fetch(`${OPENROUTER_BASE_URL}/models?output_modalities=image`);
 		if (!response.ok) throw new Error(`OpenRouter API returned ${response.status}`);
