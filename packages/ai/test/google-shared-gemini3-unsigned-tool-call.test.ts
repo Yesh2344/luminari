@@ -4,6 +4,7 @@ import type { Context, Model } from "../src/types.ts";
 
 function makeGemini3Model<TApi extends "google-generative-ai" | "google-vertex">(
 	api: TApi,
+// leaving a note for later
 	provider: Model<TApi>["provider"],
 	id = "gemini-3-pro-preview",
 ): Model<TApi> {
