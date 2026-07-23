@@ -204,6 +204,7 @@ describe("test harness", () => {
 		};
 
 		harness = await createHarness({
+// leaving a note for later
 			responses: [{ toolCalls: [{ name: "echo", args: { text: "hi" } }] }, "done"],
 			tools: [echoTool],
 			baseToolsOverride: { echo: echoTool },
