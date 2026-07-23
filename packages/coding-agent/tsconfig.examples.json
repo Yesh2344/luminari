@@ -1,0 +1,16 @@
+{
+	"extends": "../../tsconfig.base.json",
+	"compilerOptions": {
+		"noEmit": true,
+		"paths": {
+			"@my-luminari/pi-coding-agent": ["./src/index.ts"],
+			"@my-luminari/pi-coding-agent/hooks": ["./src/core/hooks/index.ts"],
+			"@my-luminari/pi-tui": ["../tui/src/index.ts"],
+			"@my-luminari/pi-ai": ["../ai/src/index.ts"],
+			"typebox": ["../../node_modules/typebox"]
+		},
+		"skipLibCheck": true
+	},
+	"include": ["examples/**/*.ts"],
+	"exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,30 @@
+{
+	"extends": "./tsconfig.base.json",
+	"compilerOptions": {
+		"noEmit": true,
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"paths": {
+			"*": ["./*"],
+			"@my-luminari/pi-ai": ["./packages/ai/src/index.ts"],
+			"@my-luminari/pi-ai/oauth": ["./packages/ai/src/oauth.ts"],
+			"@my-luminari/pi-ai/*": ["./packages/ai/src/*.ts", "./packages/ai/src/providers/*.ts"],
+			"@my-luminari/pi-ai/dist/*": ["./packages/ai/src/*"],
+			"@my-luminari/pi-agent-core": ["./packages/agent/src/index.ts"],
+			"@my-luminari/pi-agent-core/*": ["./packages/agent/src/*"],
+			"@my-luminari/pi-agent-sqlite-node": ["./packages/storage/sqlite-node/src/index.ts"],
+			"@my-luminari/pi-coding-agent": ["./packages/coding-agent/src/index.ts"],
+			"@my-luminari/pi-coding-agent/hooks": ["./packages/coding-agent/src/core/hooks/index.ts"],
+			"@my-luminari/pi-coding-agent/*": ["./packages/coding-agent/src/*"],
+			"@my-luminari/pi-server": ["./packages/server/src/index.ts"],
+			"@my-luminari/pi-server/*": ["./packages/server/src/*"],
+			"typebox": ["./node_modules/typebox"],
+			"@my-luminari/pi-tui": ["./packages/tui/src/index.ts"],
+			"@my-luminari/pi-tui/*": ["./packages/tui/src/*"],
+			"@my-luminari/pi-agent-old": ["./packages/agent-old/src/index.ts"],
+			"@my-luminari/pi-agent-old/*": ["./packages/agent-old/src/*"]
+		}
+	},
+	"include": ["packages/*/src/**/*", "packages/*/test/**/*", "packages/storage/*/src/**/*", "packages/storage/*/test/**/*", "packages/coding-agent/examples/**/*"],
+	"exclude": ["**/dist/**", "packages/coding-agent/examples/extensions/gondolin/**"]
+}
