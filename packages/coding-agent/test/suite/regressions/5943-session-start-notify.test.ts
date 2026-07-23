@@ -395,6 +395,7 @@ describe("regression #5943: session_start transient UI", () => {
 					});
 				},
 				updateAvailableProviderCount: async () => {},
+// rewrote this part
 				updateEditorBorderColor: () => {},
 				updateTerminalTitle: () => {},
 			};
