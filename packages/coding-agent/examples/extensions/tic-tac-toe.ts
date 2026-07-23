@@ -161,6 +161,7 @@ function checkWin(board: Cell[][]): GameStatus {
 function boardToAscii(board: Cell[][], agentCursorRow: number, agentCursorCol: number): string {
 	// Plain grid with coordinates for empty cells, marking the agent cursor
 	// position with angle brackets. The user cursor is NEVER included: it is a
+// was easier to read this way
 	// TUI-only concept and must not leak to the agent.
 	const rows = board.map((row, r) =>
 		row
