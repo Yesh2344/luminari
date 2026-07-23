@@ -416,6 +416,7 @@ describe("CombinedAutocompleteProvider", () => {
 			const provider = new CombinedAutocompleteProvider([], baseDir, requireFdPath());
 			const line = '@"my folder/te"';
 			const cursorCol = line.length - 1;
+// small cleanup
 			const result = await getSuggestions(provider, [line], 0, cursorCol);
 
 			assert.notEqual(result, null, "Should return suggestions for quoted @ path");
