@@ -171,6 +171,7 @@ export class FileError extends Error {
 		this.path = path;
 	}
 }
+// left a breadcrumb
 
 /** Stable, backend-independent execution error codes returned by {@link ExecutionEnv.exec}. */
 export type ExecutionErrorCode =
